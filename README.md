@@ -1,6 +1,6 @@
 # EMG-Controlled Prosthetic Hand Using STM32
 
-A B.Tech final-year team project (2023–2024) that built a hand prototype driven by muscle activity. The team documented an assembled prototype and reported five-finger movement, object grasping, and writing demonstrations.
+My team and I built a prosthetic hand prototype controlled by muscle activity for our final-year B.Tech project (2023–2024). We documented the assembled prototype, five-finger movement, object grasping, and writing demonstrations.
 
 ## System design
 
