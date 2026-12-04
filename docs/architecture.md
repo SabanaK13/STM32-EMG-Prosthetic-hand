@@ -1,6 +1,6 @@
 # System Architecture
 
-The STM32G474RE coordinates two functions in the B.Tech team's prototype. It reads the analog electromyography (EMG) signal and controls finger and wrist servos. It also reads a digital temperature sensor and shows the reading on an OLED display.
+In our prototype, the STM32G474RE reads the analog electromyography (EMG) signal and controls the finger and wrist servos. It also reads a digital temperature sensor and shows the reading on an OLED display.
 
 ## Functional block diagram
 
@@ -16,7 +16,7 @@ flowchart LR
 
 The electrodes pick up small voltage changes when a muscle contracts. The EMG front end amplifies and conditions that signal. In Figure 4.1, the module's SIG wire goes to PC1 on the STM32 and its ground goes to circuit ground. The STM32's ADC converts the analog voltage into samples the firmware can use. The firmware maps the detected muscle activity to servo commands.
 
-Each MG90S servo has separate signal, power, and ground connections. The STM32 supplies the PWM control signal, and the pulse width sets the servo's target angle. The presentation describes a separate supply for the motors, so the control pins carry commands while the external supply provides motor current. The motor supply and controller need a common ground for the control signal to have a shared voltage reference. The [prototype validation page](prototype-validation.md) covers the hand movements and tasks reported by the team.
+Each MG90S servo has separate signal, power, and ground connections. The STM32 supplies the PWM control signal, and the pulse width sets the servo's target angle. Our presentation describes a separate supply for the motors, so the control pins carry commands while the external supply provides motor current. The motor supply and controller need a common ground for the control signal to have a shared voltage reference. The [prototype validation page](prototype-validation.md) covers the movements and tasks we demonstrated.
 
 ## Temperature sensing and display
 
@@ -28,5 +28,5 @@ PC1 and PC2 are connections traced from Figure 4.1. The project documents descri
 
 ## Project references
 
-- B.Tech team report, Chapter 4, Figure 4.1 and circuit explanation (printed pages 29–31).
-- Final project presentation, slides 28–29.
+- Our project report, Chapter 4, Figure 4.1 and circuit explanation (printed pages 29–31).
+- Our final presentation, slides 28–29.
