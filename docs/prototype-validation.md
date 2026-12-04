@@ -2,8 +2,7 @@
 
 Our project report shows the assembled prototype with the STM32 board, wiring, and mounted servos. We progressed from moving a single finger to moving all five fingers, then demonstrated object grasping and writing.
 
-<img width="572" height="950" alt="image" src="https://github.com/user-attachments/assets/dfaca8fe-5c86-40a3-a52f-b8018a37065b" />
-
+![Assembled STM32 prosthetic hand prototype](Prototype.jpg)
 
 *Prototype photograph from our final presentation, slide 30.*
 
