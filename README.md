@@ -18,4 +18,7 @@ The project presentation describes checks of EMG signal quality, peripheral inte
 
 ## Repository contents
 
-This repository contains a project overview. Firmware, schematics, and prototype media are pending source review and attribution.
+- [System architecture](docs/architecture.md) — circuit connections, signal flow, and hardware interfaces.
+- [Prototype validation](docs/prototype-validation.md) — prototype photo, demonstrations, and testing notes.
+
+The original firmware and schematic files are pending source review and attribution.
